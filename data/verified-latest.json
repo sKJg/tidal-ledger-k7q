@@ -1,12 +1,12 @@
 {
  "analysis_eligible": false,
- "asof": "2026-11-27",
+ "asof": "2026-11-30",
  "bundle_root": ".",
- "completed_utc": "2026-11-28T07:59:47.846665Z",
+ "completed_utc": "2026-12-01T10:59:12.629569Z",
  "contract_asof": null,
  "contract_date_status": "UNPROVEN_GLOBAL_MARKER",
- "marker_asof": "2026-11-27",
+ "marker_asof": "2026-11-30",
  "quality_scope": "BUNDLE_INTEGRITY_ONLY",
- "quality_sha256": "f838036062366e3e67fffb430dcc45d7b1dddcdea94d5f18e98d50dde10f9873",
+ "quality_sha256": "3b6ed107b9bb5ec8097dcdd064cfe64034a6d89c44d3bca215dad22d211ed18b",
  "source": "OCC"
 }
