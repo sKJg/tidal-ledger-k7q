@@ -1,10 +1,10 @@
 {
  "analysis_eligible": false,
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "contract_asof": null,
  "contract_date_status": "UNPROVEN_GLOBAL_MARKER",
  "errors": [],
- "marker_asof": "2026-12-04",
+ "marker_asof": "2026-12-07",
  "quality_scope": "BUNDLE_INTEGRITY_ONLY",
  "symbols": [
   "MSTR",
