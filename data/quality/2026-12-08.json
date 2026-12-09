@@ -1,0 +1,159 @@
+{
+ "analysis_eligible": false,
+ "asof": "2026-12-08",
+ "completed_utc": "2026-12-09T06:51:41.238705Z",
+ "contract_asof": null,
+ "contract_date_status": "UNPROVEN_GLOBAL_MARKER",
+ "latest_after_sha256": "ce0c47d1767763b297a8019e167df4ed50c0ef1074c44de05b5b8d8edbf7aea4",
+ "latest_before": {
+  "exists": true,
+  "sha256": "f3c4f6e57fb78c0a6466d2ca512f31c288dd21a868dbb54db57b49f142caba0f"
+ },
+ "marker_after": {
+  "asof": "2026-12-08",
+  "raw_gzip_sha256": "91e24e1a76d953b947d4de960d8c10b210ace0246685f85db096307c1142d4fb",
+  "raw_path": "data/raw/2026-12-08/marker-after.json.gz",
+  "received_utc": "2026-12-09T06:51:41.114822Z",
+  "requested_date": "12/09/2026",
+  "requested_utc": "2026-12-09T06:51:39.202799Z",
+  "sha256": "572510c99a425ef5ed5c6637f29aba290b021878716b8ecd4b7b3fc43b72327b"
+ },
+ "marker_asof": "2026-12-08",
+ "marker_before": {
+  "asof": "2026-12-08",
+  "raw_gzip_sha256": "91e24e1a76d953b947d4de960d8c10b210ace0246685f85db096307c1142d4fb",
+  "raw_path": "data/raw/2026-12-08/marker-before.json.gz",
+  "received_utc": "2026-12-09T06:51:07.855039Z",
+  "requested_date": "12/09/2026",
+  "requested_utc": "2026-12-09T06:51:06.225560Z",
+  "sha256": "572510c99a425ef5ed5c6637f29aba290b021878716b8ecd4b7b3fc43b72327b"
+ },
+ "planned_artifacts": [
+  {
+   "path": "data/raw/2026-12-08/NDX.tsv.gz",
+   "sha256": "28c06988a14632d7a2e99887136b9ef108da0dfebb94b6ac65694b7a39634adb"
+  },
+  {
+   "path": "data/NDX/2026-12-08.csv",
+   "sha256": "aa714bb352b28e83d31e2e62b61f25c72cb71e73aeb61309a82aef9505192549"
+  },
+  {
+   "path": "data/raw/2026-12-08/SOXX.tsv.gz",
+   "sha256": "50eacc561860d064a2d51cfdcf22210876df6dcfe9531777fcd41851e7347eeb"
+  },
+  {
+   "path": "data/SOXX/2026-12-08.csv",
+   "sha256": "2c23badf24424b718d3cba4e64f062d3a2c251fcdf425e0335042fc5bd189c7e"
+  },
+  {
+   "path": "data/raw/2026-12-08/NBIS.tsv.gz",
+   "sha256": "a0148bb79b23729b6d379d7b86e42c6a2a6e962ac7898d13aa99789b31f67f6e"
+  },
+  {
+   "path": "data/NBIS/2026-12-08.csv",
+   "sha256": "5e4ab376acc0aaa273fbb3f1b94beed6b2a48ea9557adeb61555070080efd4fc"
+  },
+  {
+   "path": "data/raw/2026-12-08/SKHY.tsv.gz",
+   "sha256": "58c32ed312376d8ba4629df8520b1e794f239b95f40db5d9ba50994bf50168ac"
+  },
+  {
+   "path": "data/SKHY/2026-12-08.csv",
+   "sha256": "cca101d8caf16639fe854bb32e46a35232f6b53634b02a60c88fc40347f614c5"
+  },
+  {
+   "path": "data/raw/2026-12-08/NVDA.tsv.gz",
+   "sha256": "7cc3a0aa411e9e9230b51c4d991e96bcf92ace889d5bd989fa237cb714adce68"
+  },
+  {
+   "path": "data/NVDA/2026-12-08.csv",
+   "sha256": "f0535e8a1751cef891e9879db11614b80ea3a7bf64cf250a60ae2d2cf52bc5b1"
+  },
+  {
+   "path": "data/raw/2026-12-08/MSTR.tsv.gz",
+   "sha256": "6fef2cb21ec1664441d9fb2674936d1b850caebaceec48c8a9afad97f76b518b"
+  },
+  {
+   "path": "data/MSTR/2026-12-08.csv",
+   "sha256": "78c5a9a3ec523e2d0faadf3f20222572132dddd7f27fae8e937fe6179a95d76b"
+  },
+  {
+   "path": "data/raw/2026-12-08/marker-before.json.gz",
+   "sha256": "91e24e1a76d953b947d4de960d8c10b210ace0246685f85db096307c1142d4fb"
+  },
+  {
+   "path": "data/raw/2026-12-08/marker-after.json.gz",
+   "sha256": "91e24e1a76d953b947d4de960d8c10b210ace0246685f85db096307c1142d4fb"
+  },
+  {
+   "path": "data/summary/2026-12-08.json",
+   "sha256": "1baa059d7a072a957589df50f1efab12f97f9024aab4a80b2510fc3553204dc9"
+  }
+ ],
+ "quality_scope": "BUNDLE_INTEGRITY_ONLY",
+ "started_utc": "2026-12-09T06:51:06.225560Z",
+ "status": "complete",
+ "symbols": {
+  "MSTR": {
+   "csv_path": "data/MSTR/2026-12-08.csv",
+   "csv_sha256": "78c5a9a3ec523e2d0faadf3f20222572132dddd7f27fae8e937fe6179a95d76b",
+   "fetched_utc": "2026-12-09T06:51:39.194838Z",
+   "raw_gzip_sha256": "6fef2cb21ec1664441d9fb2674936d1b850caebaceec48c8a9afad97f76b518b",
+   "raw_path": "data/raw/2026-12-08/MSTR.tsv.gz",
+   "raw_sha256": "ab2b470dc2c3ad1af02da0e303461a877872631d0e2f47cefa3371ed052b315c",
+   "rows": 1349,
+   "url": "https://marketdata.theocc.com/series-search?symbolType=U&symbol=MSTR"
+  },
+  "NBIS": {
+   "csv_path": "data/NBIS/2026-12-08.csv",
+   "csv_sha256": "5e4ab376acc0aaa273fbb3f1b94beed6b2a48ea9557adeb61555070080efd4fc",
+   "fetched_utc": "2026-12-09T06:51:23.057575Z",
+   "raw_gzip_sha256": "a0148bb79b23729b6d379d7b86e42c6a2a6e962ac7898d13aa99789b31f67f6e",
+   "raw_path": "data/raw/2026-12-08/NBIS.tsv.gz",
+   "raw_sha256": "9f70021da59d0986a0b2ec745e1b2e1366891241a5664991f4fc36b7bf75392b",
+   "rows": 1324,
+   "url": "https://marketdata.theocc.com/series-search?symbolType=U&symbol=NBIS"
+  },
+  "NDX": {
+   "csv_path": "data/NDX/2026-12-08.csv",
+   "csv_sha256": "aa714bb352b28e83d31e2e62b61f25c72cb71e73aeb61309a82aef9505192549",
+   "fetched_utc": "2026-12-09T06:51:12.632309Z",
+   "raw_gzip_sha256": "28c06988a14632d7a2e99887136b9ef108da0dfebb94b6ac65694b7a39634adb",
+   "raw_path": "data/raw/2026-12-08/NDX.tsv.gz",
+   "raw_sha256": "67f0bbb07d69267626b9c099e5f4afc8feb5819a5a1a02feb31a32619d824627",
+   "rows": 9141,
+   "url": "https://marketdata.theocc.com/series-search?symbolType=U&symbol=NDX"
+  },
+  "NVDA": {
+   "csv_path": "data/NVDA/2026-12-08.csv",
+   "csv_sha256": "f0535e8a1751cef891e9879db11614b80ea3a7bf64cf250a60ae2d2cf52bc5b1",
+   "fetched_utc": "2026-12-09T06:51:34.218954Z",
+   "raw_gzip_sha256": "7cc3a0aa411e9e9230b51c4d991e96bcf92ace889d5bd989fa237cb714adce68",
+   "raw_path": "data/raw/2026-12-08/NVDA.tsv.gz",
+   "raw_sha256": "03ee250f26f163fc01e8fe026cfd052a0dd33dfbabe827162b61f7417548a98e",
+   "rows": 3150,
+   "url": "https://marketdata.theocc.com/series-search?symbolType=U&symbol=NVDA"
+  },
+  "SKHY": {
+   "csv_path": "data/SKHY/2026-12-08.csv",
+   "csv_sha256": "cca101d8caf16639fe854bb32e46a35232f6b53634b02a60c88fc40347f614c5",
+   "fetched_utc": "2026-12-09T06:51:29.135827Z",
+   "raw_gzip_sha256": "58c32ed312376d8ba4629df8520b1e794f239b95f40db5d9ba50994bf50168ac",
+   "raw_path": "data/raw/2026-12-08/SKHY.tsv.gz",
+   "raw_sha256": "a3b9dfa277db8a1e2bae005fa39615b84ac06beb407ede03b4963203c7cb9d85",
+   "rows": 1391,
+   "url": "https://marketdata.theocc.com/series-search?symbolType=U&symbol=SKHY"
+  },
+  "SOXX": {
+   "csv_path": "data/SOXX/2026-12-08.csv",
+   "csv_sha256": "2c23badf24424b718d3cba4e64f062d3a2c251fcdf425e0335042fc5bd189c7e",
+   "fetched_utc": "2026-12-09T06:51:17.665512Z",
+   "raw_gzip_sha256": "50eacc561860d064a2d51cfdcf22210876df6dcfe9531777fcd41851e7347eeb",
+   "raw_path": "data/raw/2026-12-08/SOXX.tsv.gz",
+   "raw_sha256": "c26a92b3ec388817ef32d1cda3f63db05c4c805e2709942dc53279bfac14b052",
+   "rows": 2326,
+   "url": "https://marketdata.theocc.com/series-search?symbolType=U&symbol=SOXX"
+  }
+ },
+ "transaction_id": "1a1bf7a90553467b80407cc6b3001530"
+}
